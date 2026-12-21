@@ -35,8 +35,14 @@
     nav {
       display: flex;
       justify-content: space-between;
+      align-items: center;
+      gap: 20px;
       padding-top: 26px;
       padding-bottom: 26px
+    }
+
+    nav a {
+      white-space: nowrap
     }
 
     a {
@@ -511,7 +517,21 @@
       }
 
       nav {
-        font-size: 15px
+        flex-wrap: wrap;
+        gap: 12px 18px;
+        font-size: 14px;
+        padding-top: 18px;
+        padding-bottom: 18px
+      }
+
+      nav a:first-child {
+        flex: 1 0 100%;
+        font-size: 15px;
+        font-weight: 800
+      }
+
+      .wrap {
+        padding: 0 20px
       }
     }
 
