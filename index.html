@@ -199,7 +199,16 @@
       padding: 18px 14px;
       font-size: 12px;
       transform: translateZ(80px);
-      animation-delay: .2s
+      animation-delay: .2s;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column
+    }
+
+    .phone .chart {
+      height: 76px;
+      margin-top: auto;
+      margin-bottom: 0
     }
 
     .money {
@@ -315,18 +324,90 @@
       }
 
       .stage {
-        height: 450px
+        height: auto;
+        perspective: none;
+        margin: 10px 0 24px
+      }
+
+      .scene {
+        position: static;
+        transform: none !important;
+        display: flex;
+        flex-direction: column;
+        gap: 22px
+      }
+
+      .scene .card {
+        position: relative;
+        top: auto;
+        right: auto;
+        bottom: auto;
+        left: auto;
+        transform: none
       }
 
       .erp {
-        height: 300px;
-        width: 92%
+        height: auto;
+        width: 100%;
+        grid-template-columns: 44px 1fr
+      }
+
+      .erp .main {
+        padding: 16px
+      }
+
+      .erp .tiles {
+        gap: 6px
+      }
+
+      .erp .tiles span {
+        padding: 8px
       }
 
       .phone {
-        width: 150px;
-        height: 300px;
-        top: 130px
+        width: 100%;
+        max-width: 240px;
+        height: auto;
+        min-height: 290px;
+        margin: 0 auto
+      }
+
+      .phone .chart {
+        height: 68px;
+        margin-top: 18px
+      }
+
+      .finger {
+        width: 100%
+      }
+
+      .feature {
+        padding-top: 72px;
+        padding-bottom: 90px
+      }
+
+      .sec {
+        padding-bottom: 90px
+      }
+
+      .art.money-art {
+        height: auto;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 22px;
+        padding: 28px 20px
+      }
+
+      .money-art .fc {
+        position: relative;
+        left: auto;
+        right: auto;
+        top: auto;
+        bottom: auto;
+        width: 100%;
+        max-width: 260px;
+        animation: none
       }
 
       .show {
